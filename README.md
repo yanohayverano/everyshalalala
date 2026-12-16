@@ -1,9 +1,9 @@
 <p align="center">
-And pleeease come in peace, we beseech you!
+And please come in peace, we beseech you!
 </p>
 
 <p align="center">
-(Only a landing will teach them)
+(( Only a landing will teach them ))
 </p>
 
 <p align="center">
@@ -11,7 +11,7 @@ Our Earth may never survive...
 </p>
 
 <p align="center">
-(So do come, we beg youu!!!)
+(( So do come, we beg youu!!! ))
 </p>
 
 <p align="center">
